@@ -52,6 +52,7 @@ Para realizar esta práctica, debemos tener claro los siguientes temas:
 
 
 Paso 4: Acceder a WordPress.
+
 <img src="img/word.png" width="800px" />
 
 
